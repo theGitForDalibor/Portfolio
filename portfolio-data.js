@@ -110,8 +110,8 @@ const PORTFOLIO_CONFIG = {
       isPrimary: true
     },
     {
-      id: "jarvisstudio",
-      title: "JarvisStudio",
+      id: "agentstudio",
+      title: "AgentStudio",
       type: "Personal AI Agent · Built from Scratch",
       status: "Active · Open Source",
       description: "从底层实现的个人 AI Agent 项目，用于深入探索 Agent Runtime、工具执行与交互式开发流程。整体交互形态与 Claude Code、Codex 等 Coding Agent 类似，并独立实现自己的 Runtime 与工具系统。",
@@ -122,7 +122,7 @@ const PORTFOLIO_CONFIG = {
         "持续探索 Memory、Workflow 与 Agent 应用能力"
       ],
       techStack: ["Python", "Agent Runtime", "Tool Calling", "Shell Tool", "Git Tool", "Streaming", "Human-in-the-loop", "Memory"],
-      githubUrl: "https://github.com/theGitForDalibor/JarvisStudio",
+      githubUrl: "https://github.com/theGitForDalibor/AgentStudio",
       isPrimary: true
     }
   ],
@@ -131,7 +131,7 @@ const PORTFOLIO_CONFIG = {
   workflow: {
     title: "Personal Cloud AI Development Workflow",
     tagline: "Browser → Agent → Cloud Workspace → Git → Docker → Deploy",
-    description: "通过 HTTPS 访问云端 code-server 工作区，在远程环境中运行 Claude Code、Codex 与 JarvisStudio。Agent 可以参与需求分析、代码修改、测试验证、Git 提交以及 Docker 构建，形成一套实际可用的个人云端开发工作流。",
+    description: "通过 HTTPS 访问云端 code-server 工作区，在远程环境中运行 Claude Code、Codex 与 AgentStudio。Agent 可以参与需求分析、代码修改、测试验证、Git 提交以及 Docker 构建，形成一套实际可用的个人云端开发工作流。",
     conceptStatement: "将开发环境迁移到云端，让 AI Agent 可以在远程工作区中参与代码修改、测试、版本控制与部署，同时保留人工审核与最终决策。",
     steps: [
       {
@@ -150,7 +150,7 @@ const PORTFOLIO_CONFIG = {
         icon: "cpu",
         step: "03",
         name: "AI Agent Execution",
-        detail: "Claude Code / Codex / JarvisStudio 在云端终端中运行，通过模型 API 执行代码分析、修改与工具调用。"
+        detail: "Claude Code / Codex / AgentStudio 在云端终端中运行，通过模型 API 执行代码分析、修改与工具调用。"
       },
       {
         icon: "folder",
@@ -199,7 +199,7 @@ const PORTFOLIO_CONFIG = {
     {
       name: "AI Development",
       icon: "sparkles",
-      skills: ["Claude Code", "OpenAI Codex CLI", "JarvisStudio", "Agent-assisted Development", "Automated Testing", "Refactoring"]
+      skills: ["Claude Code", "OpenAI Codex CLI", "AgentStudio", "Agent-assisted Development", "Automated Testing", "Refactoring"]
     },
     {
       name: "Cloud & DevOps",
